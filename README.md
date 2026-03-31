@@ -146,8 +146,8 @@ The focus is not just visualization, but **data-driven healthcare decision-makin
 ---
  👤 Author:
   Aayush Kumar Jha
-  Aspiring Data Analyst | python • SQL • Power BI 
-📫 Open to internships, feedback, and collaboration.
+  Aspiring Data Analyst | python • SQL • Power BI.  
+  Open to internships, feedback, and collaboration.
 
 
 
